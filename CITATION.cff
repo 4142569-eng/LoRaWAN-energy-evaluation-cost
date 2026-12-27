@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+type: software
+title: "lorawan-crypto-bench: cycle-level cost of LoRaWAN cryptography on Cortex-M0+"
+abstract: >-
+  Firmware, ARMv6-M instruction-set simulator, analysis scripts and measurement logs for the paper
+  "Evaluating the energy cost of cryptographic protection in LoRaWAN end devices".
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Tertus
+    given-names: Yaroslav
+    orcid: "https://orcid.org/0009-0004-8861-6092"
+    affiliation: 'State University "Kyiv Aviation Institute"'
+  - family-names: Kozlovska
+    given-names: Diana
+    orcid: "https://orcid.org/0009-0004-6223-0319"
+    affiliation: 'State University "Kyiv Aviation Institute"'
+  - family-names: Kozlovskyi
+    given-names: Valerii
+    orcid: "https://orcid.org/0000-0002-8301-5501"
+    affiliation: 'State University "Kyiv Aviation Institute"'
+  - family-names: Kotyk
+    given-names: Bohdan
+    orcid: "https://orcid.org/0009-0005-0821-9108"
+    affiliation: 'State University "Kyiv Aviation Institute"'
+keywords:
+  - LoRaWAN
+  - AES-128
+  - Ascon
+  - lightweight cryptography
+  - instruction-set simulation
+  - Cortex-M0+

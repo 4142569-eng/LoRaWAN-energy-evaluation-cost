@@ -1,0 +1,10 @@
+__pycache__/
+out/obj_*/
+out/host_test
+ext/LoRaMac-node/
+ext/ascon-c/
+ext/ascon-c-v1.2.8/
+out/bench_ext_*
+out/fig*
+out/hw_lrwan1_*.bin
+out/*.lst
