@@ -1,0 +1,46 @@
+opt,id,scheme,payload_B,cycles,cycles_1ws,instructions,output_ok
+O2,0,LoRaMac-node uplink,12,43345,48791,26743,True
+O2,0,LoRaMac-node uplink,24,61833,69568,38254,True
+O2,0,LoRaMac-node uplink,32,61899,69634,38304,True
+O2,0,LoRaMac-node uplink,51,93423,104926,58132,True
+O2,0,LoRaMac-node uplink,64,98939,111252,61374,True
+O2,0,LoRaMac-node uplink,115,167503,188162,104272,True
+O2,0,LoRaMac-node uplink,128,173019,194488,107514,True
+O2,0,LoRaMac-node uplink,192,247099,277724,153654,True
+O2,0,LoRaMac-node uplink,222,284121,319324,176710,True
+O2,1,LoRaMac-node PayloadEncrypt,12,13270,14760,8480,True
+O2,1,LoRaMac-node PayloadEncrypt,24,26410,29377,16881,True
+O2,1,LoRaMac-node PayloadEncrypt,32,26518,29486,16964,True
+O2,1,LoRaMac-node PayloadEncrypt,51,52731,58653,33714,True
+O2,1,LoRaMac-node PayloadEncrypt,64,52906,58830,33848,True
+O2,1,LoRaMac-node PayloadEncrypt,115,105507,117341,67482,True
+O2,1,LoRaMac-node PayloadEncrypt,128,105682,117518,67616,True
+O2,1,LoRaMac-node PayloadEncrypt,192,158458,176206,101384,True
+O2,1,LoRaMac-node PayloadEncrypt,222,184820,205525,118247,True
+O2,2,LoRaMac-node MIC,12,30079,34039,18267,True
+O2,2,LoRaMac-node MIC,24,35425,40195,21377,True
+O2,2,LoRaMac-node MIC,32,35383,40152,21344,True
+O2,2,LoRaMac-node MIC,51,40690,46269,24422,True
+O2,2,LoRaMac-node MIC,64,46031,52418,27530,True
+O2,2,LoRaMac-node MIC,115,61986,70801,36794,True
+O2,2,LoRaMac-node MIC,128,67327,76950,39902,True
+O2,2,LoRaMac-node MIC,192,88623,101482,52274,True
+O2,2,LoRaMac-node MIC,222,99279,113755,58467,True
+O2,3,Ascon-AEAD128 (own),12,10254,10420,7405,
+O2,3,Ascon-AEAD128 (own),24,11991,12141,8773,
+O2,3,Ascon-AEAD128 (own),32,13701,13837,10129,
+O2,3,Ascon-AEAD128 (own),51,16201,16368,11968,
+O2,3,Ascon-AEAD128 (own),64,18055,18209,13401,
+O2,3,Ascon-AEAD128 (own),115,24909,25112,18512,
+O2,3,Ascon-AEAD128 (own),128,26763,26953,19945,
+O2,3,Ascon-AEAD128 (own),192,35471,35697,26489,
+O2,3,Ascon-AEAD128 (own),222,38710,39001,28767,
+O2,4,Ascon-AEAD128 (ascon-c ref),12,9751,9845,7080,True
+O2,4,Ascon-AEAD128 (ascon-c ref),24,11661,11733,8540,True
+O2,4,Ascon-AEAD128 (ascon-c ref),32,13887,13961,10188,True
+O2,4,Ascon-AEAD128 (ascon-c ref),51,16492,16591,12074,True
+O2,4,Ascon-AEAD128 (ascon-c ref),64,18519,18599,13602,True
+O2,4,Ascon-AEAD128 (ascon-c ref),115,25756,25867,18902,True
+O2,4,Ascon-AEAD128 (ascon-c ref),128,27783,27875,20430,True
+O2,4,Ascon-AEAD128 (ascon-c ref),192,37047,37151,27258,True
+O2,4,Ascon-AEAD128 (ascon-c ref),222,40041,40183,29379,True
