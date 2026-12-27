@@ -1,0 +1,5 @@
+opt,ctx,cycles
+Os,app128,7972
+Os,app256,11228
+O2,app128,5624
+O2,app256,7936
